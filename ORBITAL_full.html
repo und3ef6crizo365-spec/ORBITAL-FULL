@@ -1,0 +1,446 @@
+<<smaid.(OK)< />
+    K.O><tiama><!DOCTYPE html,xml,sql,<base href="targetOn" target="classFIDidOn"MOBILE />
+        >I<AM<'CEST"*amigo INVOKED:ARROK3D.SO<»%>.??????.C.SOCS.SOCKET.security framme mirrorER://HTTPS. TR. A. PLUS NOISE ADDED TUNER ON ADJUST WITH FRAME ERHGM TEMPLATE /.lock-addedd.@_@:_,-host--host...\>.tiama><\amigo>
+            <html lang="pl">
+            <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+            <meta name="theme-color" content="#080d18">
+            <meta name="description" content="ORBITAL — interaktywny panel multimedialny i centrum statusu.">
+            <title>ORBITAL — Centrum sterowania</title>
+            <style>
+            :root {
+            color-scheme: dark;
+            --bg: #080d18;
+            --panel: rgba(16, 25, 43, .92);
+            --panel2: #111d31;
+            --line: rgba(117, 158, 212, .22);
+            --text: #eaf2ff;
+            --muted: #91a4c2;
+            --accent: #55d6ff;
+            --accent2: #8b7bff;
+            --good: #4ce0a0;
+            --warn: #ffc66d;
+            --bad: #ff7188;
+            --shadow: 0 18px 50px rgba(0,0,0,.25);
+            }
+            * { box-sizing: border-box; }
+            html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+            body {
+            margin: 0; min-height: 100vh; color: var(--text);
+            font: 15px/1.55 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background:
+            radial-gradient(ellipse at 15% 0%, rgba(54,111,180,.18), transparent 36rem),
+            radial-gradient(ellipse at 90% 15%, rgba(111,72,190,.14), transparent 32rem), var(--bg);
+            }
+            body.light {
+            color-scheme: light;
+            --bg: #edf3fb; --panel: rgba(255,255,255,.94); --panel2: #e8eff9;
+            --line: rgba(52, 86, 132, .2); --text: #17253a; --muted: #5c6f8b;
+            --accent: #087ca8; --accent2: #6752d5; --good: #087c53; --warn: #9a6200; --bad: #bf2946;
+            --shadow: 0 18px 50px rgba(30,55,90,.1);
+            }
+            button, input, select { font: inherit; }
+            button, .button {
+            border: 1px solid var(--line); color: var(--text); background: var(--panel2);
+            padding: 10px 14px; border-radius: 11px; cursor: pointer;
+            transition: transform .15s ease, border-color .15s ease, background .15s ease;
+            }
+            button:hover, .button:hover { border-color: var(--accent); transform: translateY(-1px); }
+            button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+            button.primary { background: linear-gradient(120deg, var(--accent2), #237fbc); color: white; border: 0; }
+            button.danger { color: var(--bad); }
+            a { color: var(--accent); }
+            .topbar {
+            position: sticky; top: 0; z-index: 10; display: flex; align-items: center;
+            justify-content: space-between; gap: 18px; padding: 13px clamp(16px, 4vw, 42px);
+            border-bottom: 1px solid var(--line); background: color-mix(in srgb, var(--bg) 88%, transparent);
+            backdrop-filter: blur(16px);
+            }
+            .brand { display: flex; gap: 12px; align-items: center; min-width: 0; }
+            .brand-icon {
+            display: grid; place-items: center; width: 42px; height: 42px; flex: 0 0 auto;
+            border: 1px solid var(--line); border-radius: 13px; color: var(--accent);
+            background: linear-gradient(135deg, rgba(85,214,255,.15), rgba(139,123,255,.17)); font-size: 21px;
+            }
+            .brand h1 { margin: 0; font-size: 18px; letter-spacing: .16em; }
+            .brand small { color: var(--muted); display: block; font-size: 11px; letter-spacing: .04em; }
+            .top-actions { display: flex; align-items: center; gap: 9px; }
+            .clock { text-align: right; color: var(--muted); font: 12px/1.4 ui-monospace, SFMono-Regular, monospace; }
+            nav { display: flex; gap: 7px; overflow-x: auto; padding: 10px clamp(16px, 4vw, 42px); border-bottom: 1px solid var(--line); }
+            nav a { flex: 0 0 auto; padding: 7px 11px; color: var(--muted); text-decoration: none; border-radius: 9px; font-size: 13px; }
+            nav a:hover { color: var(--text); background: var(--panel2); }
+            .wrap { width: min(1440px, 100%); margin: auto; padding: 25px clamp(16px, 4vw, 42px) 36px; }
+            .hero { display: flex; align-items: flex-end; justify-content: space-between; gap: 18px; margin-bottom: 22px; }
+            .eyebrow { color: var(--accent); text-transform: uppercase; letter-spacing: .16em; font-size: 11px; font-weight: 750; }
+            .hero h2 { margin: 6px 0 5px; font-size: clamp(26px, 4vw, 40px); line-height: 1.15; }
+            .hero p { color: var(--muted); margin: 0; max-width: 680px; }
+            .badge { display: inline-flex; align-items: center; gap: 8px; padding: 8px 11px; border: 1px solid var(--line); border-radius: 999px; color: var(--good); background: var(--panel); font-size: 12px; white-space: nowrap; }
+            .dot { width: 7px; height: 7px; background: currentColor; border-radius: 50%; box-shadow: 0 0 12px currentColor; }
+            .stats { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 13px; margin-bottom: 18px; }
+            .stat, .card { border: 1px solid var(--line); border-radius: 17px; background: var(--panel); box-shadow: var(--shadow); }
+            .stat { padding: 16px 18px; }
+            .stat-label { color: var(--muted); font-size: 12px; }
+            .stat-value { font-size: 23px; font-weight: 750; margin-top: 5px; }
+            .stat-foot { color: var(--good); font-size: 11px; margin-top: 2px; }
+            .layout { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(270px, .8fr); gap: 17px; align-items: start; }
+            .stack { display: grid; gap: 17px; min-width: 0; }
+            .card { padding: 20px; min-width: 0; }
+            .card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 14px; }
+            .card h3 { margin: 0; font-size: 16px; }
+            .sub { color: var(--muted); font-size: 12px; margin-top: 3px; }
+            .pill { font-size: 10px; letter-spacing: .07em; color: var(--good); border: 1px solid currentColor; border-radius: 6px; padding: 3px 7px; white-space: nowrap; }
+            .control-row { display: flex; flex-wrap: wrap; gap: 9px; }
+            .control-row button { min-width: 90px; }
+            .notice { margin-top: 13px; padding: 10px 12px; border-radius: 10px; background: var(--panel2); color: var(--muted); font-size: 12px; }
+            .terminal {
+            padding: 14px; min-height: 155px; max-height: 310px; overflow: auto; border-radius: 12px;
+            border: 1px solid var(--line); background: rgba(0,0,0,.18); color: var(--good);
+            font: 12px/1.8 ui-monospace, SFMono-Regular, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere;
+            }
+            body.light .terminal { background: #f5f8fc; }
+            .terminal .muted { color: var(--muted); }
+            .audio-frame { width: 100%; aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: #05080f; }
+            .audio-frame iframe { width: 100%; height: 100%; border: 0; }
+            .file-drop { border: 1px dashed var(--line); border-radius: 13px; padding: 18px; text-align: center; background: var(--panel2); }
+            .file-drop input { max-width: 100%; margin-top: 12px; }
+            .file-info { color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
+            .file-preview { margin-top: 12px; max-height: 180px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; font: 12px/1.5 ui-monospace, monospace; }
+            .status-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+            .status-list li { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+            .status-list li:last-child { border-bottom: 0; }
+            .status-list span:first-child { color: var(--muted); }
+            .ok { color: var(--good); }
+            .warn { color: var(--warn); }
+            .meter-label { display: flex; justify-content: space-between; gap: 10px; color: var(--muted); font-size: 12px; margin: 15px 0 7px; }
+            .meter { height: 7px; border-radius: 99px; background: var(--panel2); overflow: hidden; }
+            .meter > span { display: block; width: 65%; height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--accent2), var(--accent)); transition: width .2s; }
+            .quick-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 9px; }
+            .quick-grid button { text-align: left; min-height: 68px; }
+            .quick-grid strong { display: block; font-size: 13px; }
+            .quick-grid small { display: block; color: var(--muted); font-size: 11px; margin-top: 3px; }
+            .search { width: 100%; padding: 11px 13px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel2); color: var(--text); }
+            footer { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 18px 0 0; margin-top: 23px; border-top: 1px solid var(--line); color: var(--muted); font-size: 11px; }
+            .toast { position: fixed; right: 18px; bottom: 18px; z-index: 30; max-width: min(360px, calc(100vw - 36px)); padding: 12px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); box-shadow: var(--shadow); opacity: 0; transform: translateY(10px); pointer-events: none; transition: .2s; }
+            .toast.show { opacity: 1; transform: translateY(0); }
+            @media (max-width: 900px) { .stats { grid-template-columns: repeat(2, minmax(0,1fr)); } .layout { grid-template-columns: 1fr; } }
+            @media (max-width: 560px) {
+            .topbar { padding: 10px 14px; } .clock { display: none; } .brand h1 { font-size: 16px; }
+            .hero { align-items: flex-start; flex-direction: column; } .stats { gap: 9px; } .stat { padding: 13px; }
+            .stat-value { font-size: 20px; } .card { padding: 15px; } .control-row button { flex: 1; }
+            }
+            @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; } }
+            </style>
+            </head>
+            <body>
+            <header class="topbar">
+            <div class="brand">
+            <div class="brand-icon" aria-hidden="true">◉</div>
+            <div><h1>ORBITAL</h1><small>CENTRUM STEROWANIA · MULTIMEDIA</small></div>
+            </div>
+            <div class="top-actions">
+            <div class="clock"><div id="clockDate">Ładowanie daty…</div><strong id="clockTime">--:--:--</strong></div>
+            <button type="button" id="themeButton" aria-label="Przełącz jasny i ciemny motyw" title="Zmień motyw">☼ Motyw</button>
+            </div>
+            </header>
+
+            <nav aria-label="Główna nawigacja">
+            <a href="#overview">Przegląd</a><a href="#controls">Sterowanie</a><a href="#music">Muzyka</a>
+            <a href="#files">Pliki</a><a href="#terminalSection">Konsola</a><a href="#status">Status</a>
+            </nav>
+
+            <main class="wrap">
+            <section class="hero" id="overview">
+            <div>
+            <div class="eyebrow">System / panel główny</div>
+            <h2>Witaj w ORBITAL.</h2>
+            <p>Jedno miejsce do sterowania panelem, sprawdzania statusu, przeglądania lokalnych plików i uruchamiania odtwarzacza.</p>
+            </div>
+            <div class="badge"><span class="dot"></span><span id="systemBadge">INTERFEJS GOTOWY</span></div>
+            </section>
+
+            <section class="stats" aria-label="Podsumowanie systemu">
+            <div class="stat"><div class="stat-label">STATUS INTERFEJSU</div><div class="stat-value">ONLINE</div><div class="stat-foot">● Strona działa lokalnie</div></div>
+            <div class="stat"><div class="stat-label">ZEGAR SYSTEMOWY</div><div class="stat-value" id="statClock">--:--</div><div class="stat-foot">Aktualizowany na żywo</div></div>
+            <div class="stat"><div class="stat-label">TRYB PANELU</div><div class="stat-value" id="modeValue">GOTOWY</div><div class="stat-foot" id="modeFoot">Czeka na polecenie</div></div>
+            <div class="stat"><div class="stat-label">ZAREJESTROWANE ZDARZENIA</div><div class="stat-value" id="eventCount">0</div><div class="stat-foot">Od otwarcia strony</div></div>
+            </section>
+
+            <div class="layout">
+            <div class="stack">
+            <section class="card" id="controls">
+            <div class="card-head"><div><h3>🎛️ Panel sterowania</h3><div class="sub">Przyciski wykonują lokalne akcje w tej stronie.</div></div><span class="pill">CONTROL</span></div>
+            <div class="control-row">
+            <button class="primary" type="button" id="startButton">▶ Start</button>
+            <button type="button" id="pauseButton">Ⅱ Pauza</button>
+            <button type="button" id="checkButton">✓ Sprawdź</button>
+            <button type="button" id="refreshButton">↻ Odśwież status</button>
+            <button type="button" id="saveButton">↓ Zapisz raport</button>
+            <button class="danger" type="button" id="stopButton">■ Stop</button>
+            </div>
+            <div class="notice" id="controlMessage" role="status" aria-live="polite">Panel gotowy. Wybierz jedną z akcji powyżej.</div>
+            <div class="meter-label"><span>Poziom sygnału (wizualizacja)</span><strong id="signalValue">65%</strong></div>
+            <div class="meter" role="progressbar" aria-label="Poziom sygnału" aria-valuemin="0" aria-valuemax="100" aria-valuenow="65" id="signalMeter"><span id="signalBar"></span></div>
+            </section>
+
+            <section class="card" id="music">
+            <div class="card-head"><div><h3>🔊 Odtwarzacz multimedialny</h3><div class="sub">Osadzony odtwarzacz YouTube — wymaga połączenia z internetem.</div></div><span class="pill">MEDIA</span></div>
+            <div class="audio-frame">
+            <iframe id="videoPlayer" src="https://www.youtube-nocookie.com/embed/yjEtTxm-SjA?rel=0" title="Odtwarzacz muzyki YouTube" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+            <div class="notice" id="mediaStatus" role="status">Wybierz odtwarzanie bezpośrednio w oknie YouTube. Przyciski panelu nie udają sterowania odtwarzaczem zewnętrznym.</div>
+            </section>
+
+            <section class="card" id="files">
+            <div class="card-head"><div><h3>📂 Pliki lokalne</h3><div class="sub">Wybierz plik z urządzenia. Plik nie jest wysyłany na serwer.</div></div><span class="pill">LOCAL</span></div>
+            <div class="file-drop">
+            <div aria-hidden="true" style="font-size:26px">⇧</div>
+            <label for="fileInput"><strong>Wybierz plik z urządzenia</strong></label><br>
+            <input type="file" id="fileInput">
+            <p class="file-info" id="fileStatus">Nie wybrano pliku.</p>
+            <pre class="file-preview" id="filePreview" hidden></pre>
+            </div>
+            <div class="notice">Podgląd tekstu jest dostępny dla plików tekstowych. Inne typy plików pokażą nazwę i rozmiar.</div>
+            </section>
+
+            <section class="card" id="terminalSection">
+            <div class="card-head"><div><h3>⌘ Konsola zdarzeń</h3><div class="sub">Raport z działań wykonanych w panelu.</div></div><button type="button" id="clearLogButton">Wyczyść log</button></div>
+            <div class="terminal" id="terminalOutput" role="log" aria-live="polite">[BOOT] ORBITAL UI uruchomiony.
+            [OK] Interfejs gotowy.
+            [INFO] Oczekiwanie na działanie użytkownika.</div>
+            </section>
+            </div>
+
+            <aside class="stack" id="status">
+            <section class="card">
+            <div class="card-head"><div><h3>📡 Status systemu</h3><div class="sub">Rzeczywisty status tej strony, bez udawania testów sieci.</div></div><span class="pill">LIVE UI</span></div>
+            <ul class="status-list">
+            <li><span>Interfejs</span><strong class="ok" id="uiStatus">● GOTOWY</strong></li>
+            <li><span>JavaScript</span><strong class="ok">● AKTYWNY</strong></li>
+            <li><span>Połączenie sieciowe</span><strong id="networkStatus" class="ok">● SPRAWDZANIE</strong></li>
+            <li><span>Wybrany plik</span><strong id="selectedStatus">—</strong></li>
+            <li><span>Tryb</span><strong id="asideMode">GOTOWY</strong></li>
+            </ul>
+            <div class="meter-label"><span>Postęp wizualny</span><strong id="progressValue">65%</strong></div>
+            <div class="meter" role="progressbar" aria-label="Postęp wizualny" aria-valuemin="0" aria-valuemax="100" aria-valuenow="65" id="progressMeter"><span id="progressBar"></span></div>
+            </section>
+
+            <section class="card">
+            <div class="card-head"><div><h3>⚡ Szybkie akcje</h3><div class="sub">Skróty do najczęstszych funkcji.</div></div></div>
+            <div class="quick-grid">
+            <button type="button" data-action="check"><strong>✓ Diagnostyka</strong><small>Sprawdź interfejs</small></button>
+            <button type="button" data-action="save"><strong>↓ Eksport</strong><small>Zapisz raport TXT</small></button>
+            <button type="button" data-action="theme"><strong>◐ Motyw</strong><small>Zmień wygląd</small></button>
+            <button type="button" data-action="top"><strong>↑ Na górę</strong><small>Wróć do początku</small></button>
+            </div>
+            </section>
+
+            <section class="card">
+            <div class="card-head"><div><h3>⌕ Szukaj w panelu</h3><div class="sub">Wpisz nazwę sekcji, np. „pliki”.</div></div></div>
+            <input class="search" id="sectionSearch" type="search" placeholder="Szukaj sekcji…" autocomplete="off" aria-label="Szukaj sekcji">
+            <div class="notice" id="searchStatus">Wpisz hasło, aby znaleźć pasującą sekcję.</div>
+            </section>
+            </aside>
+            </div>
+
+            <footer><span>ORBITAL · HTML5 / CSS / JavaScript</span><span>Panel demonstracyjny — akcje lokalne, bez połączenia z backendem.</span></footer>
+            </main>
+            <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+            <script>
+            "use strict";
+            (() => {
+            const $ = (id) => document.getElementById(id);
+            const state = { mode: "GOTOWY", events: 0, signal: 65, selectedFile: null, log: [] };
+            let toastTimer;
+
+            function timestamp() {
+            return new Date().toLocaleTimeString("pl-PL", { hour12: false });
+            }
+            function log(message, type = "INFO") {
+            const line = `[${timestamp()}] [${type}] ${message}`;
+            state.log.push(line);
+            state.events += 1;
+            $("eventCount").textContent = String(state.events);
+            const terminal = $("terminalOutput");
+            terminal.textContent = state.log.slice(-100).join("\\n");
+            terminal.scrollTop = terminal.scrollHeight;
+            }
+            function toast(message) {
+            const el = $("toast");
+            el.textContent = message;
+            el.classList.add("show");
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+            }
+            function setMode(mode, message) {
+            state.mode = mode;
+            $("modeValue").textContent = mode;
+            $("asideMode").textContent = mode;
+            $("modeFoot").textContent = message;
+            $("controlMessage").textContent = message;
+            log(message, mode === "BŁĄD" ? "ERROR" : "ACTION");
+            }
+            function updateClock() {
+            const now = new Date();
+            $("clockDate").textContent = now.toLocaleDateString("pl-PL", { weekday: "short", year: "numeric", month: "short", day: "numeric" });
+            $("clockTime").textContent = now.toLocaleTimeString("pl-PL", { hour12: false });
+            $("statClock").textContent = now.toLocaleTimeString("pl-PL", { hour: "2-digit", minute: "2-digit", hour12: false });
+            }
+            function setSignal(value) {
+            state.signal = Math.max(0, Math.min(100, value));
+            ["signalValue", "progressValue"].forEach(id => $(id).textContent = `${state.signal}%`);
+            ["signalBar", "progressBar"].forEach(id => $(id).style.width = `${state.signal}%`);
+            ["signalMeter", "progressMeter"].forEach(id => $(id).setAttribute("aria-valuenow", String(state.signal)));
+            }
+            function checkSystem() {
+            const checks = [
+            `Dokument HTML: ${document.documentElement ? "OK" : "BRAK"}`,
+            `JavaScript: ${typeof window.addEventListener === "function" ? "OK" : "BRAK"}`,
+            `Obsługa plików: ${typeof FileReader !== "undefined" ? "OK" : "OGRANICZONA"}`,
+            `Sieć przeglądarki: ${navigator.onLine ? "ONLINE" : "OFFLINE"}`
+            ];
+            checks.forEach(item => log(item, "CHECK"));
+            setSignal(85 + Math.floor(Math.random() * 16));
+            setMode("SPRAWDZONO", "Diagnostyka interfejsu zakończona. Szczegóły znajdziesz w konsoli.");
+            toast("Diagnostyka zakończona.");
+            }
+            function saveReport() {
+            const report = [
+            "ORBITAL — RAPORT STATUSU",
+            `Data: ${new Date().toLocaleString("pl-PL")}`,
+            `Tryb panelu: ${state.mode}`,
+            `Liczba zdarzeń: ${state.events}`,
+            `Poziom wizualny: ${state.signal}%`,
+            `Wybrany plik: ${state.selectedFile ? state.selectedFile.name : "brak"}`,
+            "",
+            "LOG ZDARZEŃ:",
+            ...state.log
+            ].join("\\n");
+            const blob = new Blob([report], { type: "text/plain;charset=utf-8" });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement("a");
+            link.href = url;
+            link.download = `orbital-raport-${new Date().toISOString().slice(0,10)}.txt`;
+            document.body.appendChild(link);
+            link.click();
+            link.remove();
+            setTimeout(() => URL.revokeObjectURL(url), 1000);
+            log("Raport został przygotowany do pobrania.", "SAVE");
+            toast("Raport TXT został zapisany.");
+            }
+            function toggleTheme() {
+            document.body.classList.toggle("light");
+            const light = document.body.classList.contains("light");
+            try { localStorage.setItem("orbital-theme", light ? "light" : "dark"); } catch (_) {}
+            log(`Motyw: ${light ? "jasny" : "ciemny"}.`, "UI");
+            toast(`Włączono ${light ? "jasny" : "ciemny"} motyw.`);
+            }
+
+            $("startButton").addEventListener("click", () => {
+            setMode("AKTYWNY", "Panel uruchomiony. Możesz korzystać z dostępnych funkcji.");
+            setSignal(Math.min(100, state.signal + 5));
+            });
+            $("pauseButton").addEventListener("click", () => setMode("PAUZA", "Panel oznaczono jako wstrzymany. Odtwarzaczem YouTube steruj w jego oknie."));
+            $("stopButton").addEventListener("click", () => {
+            setMode("STOP", "Panel zatrzymany. Strona pozostaje dostępna; kliknij Start, aby wznowić tryb aktywny.");
+            setSignal(0);
+            });
+            $("checkButton").addEventListener("click", checkSystem);
+            $("refreshButton").addEventListener("click", () => {
+            updateClock();
+            $("networkStatus").textContent = navigator.onLine ? "● ONLINE" : "● OFFLINE";
+            $("networkStatus").className = navigator.onLine ? "ok" : "warn";
+            setMode("ODŚWIEŻONO", "Odświeżono zegar i status połączenia przeglądarki.");
+            setSignal(65);
+            });
+            $("saveButton").addEventListener("click", saveReport);
+            $("clearLogButton").addEventListener("click", () => {
+            state.log = [];
+            $("terminalOutput").textContent = "Log wyczyszczony. Nowe zdarzenia pojawią się tutaj.";
+            log("Konsola została wyczyszczona.", "UI");
+            toast("Wyczyszczono log.");
+            });
+            $("themeButton").addEventListener("click", toggleTheme);
+            document.querySelectorAll("[data-action]").forEach(button => button.addEventListener("click", () => {
+            const action = button.dataset.action;
+            if (action === "check") checkSystem();
+            if (action === "save") saveReport();
+            if (action === "theme") toggleTheme();
+            if (action === "top") window.scrollTo({ top: 0, behavior: "smooth" });
+            }));
+
+            $("fileInput").addEventListener("change", async (event) => {
+            const file = event.target.files && event.target.files[0];
+            const preview = $("filePreview");
+            if (!file) {
+            state.selectedFile = null;
+            $("fileStatus").textContent = "Nie wybrano pliku.";
+            $("selectedStatus").textContent = "—";
+            preview.hidden = true;
+            preview.textContent = "";
+            return;
+            }
+            state.selectedFile = file;
+            $("fileStatus").textContent = `${file.name} · ${file.size.toLocaleString("pl-PL")} bajtów · ${file.type || "typ nieznany"}`;
+            $("selectedStatus").textContent = "WYBRANO";
+            log(`Wybrano plik: ${file.name} (${file.size} bajtów).`, "FILE");
+            const looksText = file.type.startsWith("text/") || /\.(txt|html?|css|js|json|xml|md|csv|log)$/i.test(file.name);
+            if (looksText && file.size <= 500000) {
+            try {
+            preview.textContent = await file.text();
+            preview.hidden = false;
+            } catch (_) {
+            preview.textContent = "Nie udało się odczytać podglądu tego pliku.";
+            preview.hidden = false;
+            }
+            } else {
+            preview.hidden = false;
+            preview.textContent = file.size > 500000
+            ? "Podgląd pominięto, ponieważ plik ma ponad 500 KB."
+            : "Podgląd tekstowy nie jest dostępny dla tego typu pliku.";
+            }
+            toast("Plik wybrany lokalnie.");
+            });
+
+            $("sectionSearch").addEventListener("input", (event) => {
+            const query = event.target.value.trim().toLocaleLowerCase("pl");
+            const sections = [...document.querySelectorAll("main section.card, main aside section.card")];
+            if (!query) {
+            sections.forEach(section => section.hidden = false);
+            $("searchStatus").textContent = "Wpisz hasło, aby znaleźć pasującą sekcję.";
+            return;
+            }
+            let count = 0;
+            sections.forEach(section => {
+            const match = section.textContent.toLocaleLowerCase("pl").includes(query);
+            section.hidden = !match;
+            if (match) count++;
+            });
+            $("searchStatus").textContent = count ? `Znaleziono sekcje: ${count}.` : "Nie znaleziono pasującej sekcji.";
+            });
+
+            window.addEventListener("online", () => {
+            $("networkStatus").textContent = "● ONLINE";
+            $("networkStatus").className = "ok";
+            log("Przeglądarka zgłasza połączenie sieciowe.", "NETWORK");
+            });
+            window.addEventListener("offline", () => {
+            $("networkStatus").textContent = "● OFFLINE";
+            $("networkStatus").className = "warn";
+            log("Przeglądarka zgłasza brak połączenia sieciowego.", "NETWORK");
+            });
+
+            try {
+            if (localStorage.getItem("orbital-theme") === "light") document.body.classList.add("light");
+            } catch (_) {}
+            updateClock();
+            setInterval(updateClock, 1000);
+            $("networkStatus").textContent = navigator.onLine ? "● ONLINE" : "● OFFLINE";
+            $("networkStatus").className = navigator.onLine ? "ok" : "warn";
+            log("Zegar, przyciski, raport i obsługa plików gotowe.", "BOOT");
+            })();
+            </script>
+            </body>
+            </html>
+            <\K.O\>
